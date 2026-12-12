@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #edf4ef;
+  color: #172a20;
+  font-family: Arial, sans-serif;
+}
+
+.training {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+}
+
+#exercise-form,
+.training__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+#exercise-form label {
+  flex-basis: 100%;
+}
+
+#exercise-title {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #73877b;
+  border-radius: 8px;
+  font: inherit;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #1d6143;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+#suggest-exercise {
+  margin-top: 12px;
+}
+
+#exercise-list {
+  padding: 0;
+  list-style: none;
+}
+
+.training__item {
+  margin-bottom: 8px;
+  padding: 12px;
+  background: #f0f5f1;
+  border-radius: 8px;
+}
+
+.training__item > span {
+  flex: 1 1 180px;
+  overflow-wrap: anywhere;
+}
+
+.training__item--completed > span {
+  color: #4a5d51;
+  text-decoration: line-through;
+}
+
+button[data-action='delete'] {
+  background: #8b3737;
+}

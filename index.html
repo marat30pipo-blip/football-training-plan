@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>План футбольной тренировки</title>
+  <script src="./script.js" defer></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="training">
+    <h1>План футбольной тренировки</h1>
+
+    <form id="exercise-form">
+      <label for="exercise-title">Название упражнения</label>
+      <input id="exercise-title" type="text" required>
+      <button type="submit">Добавить</button>
+    </form>
+
+    <button id="suggest-exercise" type="button">Предложить упражнение</button>
+    <p id="suggestion-status" role="status"></p>
+
+    <h2>Упражнения</h2>
+<ul id="exercise-list"></ul>
+  </main>
+</body>
+</html>
