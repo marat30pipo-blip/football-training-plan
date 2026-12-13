@@ -89,7 +89,6 @@ button[data-action='delete'] {
 .training__facts {
   margin-top: 24px;
   padding: 16px;
-  border-left: 4px solid #1d6143;
   border-radius: 8px;
   background: #e7f2eb;
 }
