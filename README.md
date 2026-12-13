@@ -1,5 +1,7 @@
 # План футбольной тренировки
 
+[Открыть приложение](https://marat30pipo-blip.github.io/football-training-plan/)
+
 Учебное веб-приложение на HTML, CSS и JavaScript для составления плана тренировки.
 
 ## Возможности
