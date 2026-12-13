@@ -74,3 +74,40 @@ button {
 button[data-action='delete'] {
   background: #8b3737;
 }
+
+.training {
+  max-width: 720px;
+  padding: clamp(16px, 4vw, 32px);
+  box-shadow: 0 12px 32px #172a2014;
+}
+
+.training h1 {
+  margin-top: 0;
+  font-size: clamp(26px, 5vw, 36px);
+}
+
+.training__facts {
+  margin-top: 24px;
+  padding: 16px;
+  border-left: 4px solid #1d6143;
+  border-radius: 8px;
+  background: #e7f2eb;
+}
+
+.training__facts h2 {
+  margin: 0 0 12px;
+}
+
+.training__fact {
+  margin: 12px 0 0;
+  line-height: 1.5;
+}
+
+.training__fact:empty {
+  display: none;
+}
+
+button:focus-visible {
+  outline: 3px solid #1d6143;
+  outline-offset: 3px;
+}

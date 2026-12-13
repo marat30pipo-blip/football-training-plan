@@ -121,5 +121,51 @@ suggestExerciseButton.addEventListener('click', () => {
     });
 });
 
+
+const showFootballFactButton = document.querySelector('#show-football-fact');
+const footballFact = document.querySelector('#football-fact');
+
+let footballFacts = [];
+let factIndex = 0;
+
+const showNextFootballFact = () => {
+  footballFact.textContent = footballFacts[factIndex];
+  factIndex = (factIndex + 1) % footballFacts.length;
+};
+
+showFootballFactButton.addEventListener('click', () => {
+  if (footballFacts.length > 0) {
+    showNextFootballFact();
+    return;
+  }
+
+  showFootballFactButton.disabled = true;
+  footballFact.textContent = 'Загружаем факты…';
+
+  fetch('./football-facts.json')
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error('Не удалось получить файл с фактами');
+      }
+
+      return response.json();
+    })
+    .then((loadedFacts) => {
+      if (!Array.isArray(loadedFacts) || loadedFacts.length === 0) {
+        throw new Error('В файле нет списка фактов');
+      }
+
+      footballFacts = loadedFacts;
+      showNextFootballFact();
+    })
+    .catch(() => {
+      footballFact.textContent = 'Не удалось загрузить факты. Попробуй ещё раз.';
+    })
+    .finally(() => {
+      showFootballFactButton.disabled = false;
+    });
+});
+
+
 loadExercises();
 renderExercises();
